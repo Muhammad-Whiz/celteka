@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="180" height="180" role="img">
+
+  <g transform="translate(100,112)"><animateTransform attributeName="transform" type="translate" values="96 112;104 112;96 112" dur="1.6s" repeatCount="indefinite" additive="sum"/>
+    <rect x="-52" y="-26" width="76" height="40" rx="8" fill="#0f766e"/>
+    <path d="M24,-20 L48,-4 L48,14 L24,14 Z" fill="#14b8a6"/>
+    <rect x="30" y="-14" width="14" height="12" rx="2" fill="#ccfbf1"/>
+    <rect x="-52" y="6" width="102" height="8" fill="#115e59"/>
+    <circle cx="-30" cy="20" r="10" fill="#1c1917"/>
+    <circle cx="30" cy="20" r="10" fill="#1c1917"/>
+    <circle cx="-30" cy="20" r="4" fill="#9ca3af"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="30" cy="20" r="4" fill="#9ca3af"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="0.9s" repeatCount="indefinite"/></circle>
+  </g>
+  <g stroke="#99f6e4" stroke-width="4" stroke-linecap="round" opacity="0.8">
+    <line x1="26" y1="66" x2="44" y2="66"><animate attributeName="x1" values="20;40;20" dur="1.2s" repeatCount="indefinite"/></line>
+    <line x1="30" y1="76" x2="52" y2="76"><animate attributeName="x1" values="26;48;26" dur="1.4s" begin="0.2s" repeatCount="indefinite"/></line>
+  </g>
+</svg>
